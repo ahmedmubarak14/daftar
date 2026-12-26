@@ -2,258 +2,347 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Daftar | Finance for Saudi startups</title>
-<meta name="description" content="Explore bilingual bookkeeping, cash flow and compliance tracking for Saudi startups in the Daftar demo.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar | Accounting for Saudi startups</title>
+<meta name="description" content="Explore Daftar’s bilingual workspace for bookkeeping, cash flow, and filing deadlines in Saudi Arabia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
 <style>
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;color:#102f26;background:#fbfaf4;font:16px/1.55 Arial,sans-serif}
-a,button{color:inherit;text-decoration:none;cursor:pointer}
-button{background:none;border:0;font:inherit;padding:0}
-a:hover,button:hover{color:#397658}
-:focus-visible{outline:3px solid #df9832;outline-offset:4px}
-svg{vertical-align:middle}
-.wrap{width:min(1160px,91%);margin:auto}
-header,nav,.actions,.logo,.btn,.row,.lang,footer{display:flex;align-items:center}
-header,footer,.row{justify-content:space-between}
-header{height:88px;border-bottom:1px solid #153f2920}
-.logo{font-size:30px;letter-spacing:-1.6px;font-weight:700;gap:8px}
-.logo svg{width:34px;height:36px}
-nav,.actions{gap:30px;font-size:14px;font-weight:500}
-.btn,.lang{gap:10px;justify-content:center}
-.btn{font-size:15px;font-weight:600;border-radius:100px;padding:15px 25px;background:#103e30;color:white;transition:background .2s}
-.btn:hover{color:white;background:#25614c}
-header .btn{padding:11px 19px;font-size:14px}
-.arrow{font-size:1.25em;line-height:1}
-[dir=rtl] .arrow{transform:scaleX(-1)}
-.hero{position:relative;text-align:center;isolation:isolate;padding:76px 0 0}
-.scene{position:absolute;top:0;width:100%;height:clamp(570px,46vw,680px);left:0;z-index:-1;overflow:hidden}
-.scene svg{width:100%;height:100%}
-.tag{font-size:12px;letter-spacing:1.6px;font-weight:bold;text-transform:uppercase;color:#476752;display:flex;align-items:center;justify-content:center;gap:9px}
-h1,h2,h3,p{margin:0}
-h1,h2{font-weight:500;letter-spacing:-.065em;line-height:1.08}
-h1{font-size:clamp(56px,7.25vw,112px);margin:18px auto 20px}
-em{font-family:Georgia,serif;font-weight:400;color:#387155}
-.hero>p{font-size:clamp(17px,1.45vw,21px);color:#506359;max-width:570px;margin:auto;text-wrap:balance}
-.hero .actions{justify-content:center;margin:31px auto 64px;gap:14px}
-.light{background:#fffdf6;border:1px solid #bac7b9;color:#143b2d}
-.preview{width:min(1040px,88%);margin:auto;background:white;border-radius:24px;border:7px solid #ffffffa6;background-clip:padding-box;box-shadow:0 27px 60px #17342516,0 0 0 1px #103e3014;display:grid;grid-template-columns:19% 1fr;text-align:start;overflow:hidden;font-size:14px}
-aside{background:#103e30;padding:25px 15px;color:#f4f9ee}
-aside .logo{font-size:23px;margin:0 10px 28px}
-aside .logo svg{width:26px}
-aside a,aside .current{display:flex;align-items:center;gap:12px;padding:12px;border-radius:9px;margin-bottom:4px}
-aside a{color:#d6e4db}
-aside a:hover{background:#ffffff15;color:white}
-.current{background:#d4f983;color:#103e30;font-weight:bold}
-.board{padding:28px 3.7%;min-width:0;background:#fff}
-.board h3{font-size:24px;letter-spacing:-.04em}
-.sample{font-size:12px;color:#587264;background:#eff4ee;padding:5px 10px;border-radius:20px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
-.stat,.chart{padding:18px;border:1px solid #e1e8e2;border-radius:14px;position:relative;overflow:hidden}
-.stat:first-child{background:#eff8df;border-color:#e3efce}
-.stat{color:#506659;font-size:13px}
-.stat b{color:#112f24;display:block;font-size:clamp(19px,2vw,30px);letter-spacing:-.04em;margin:5px 0 8px}
-small{font-size:12px;font-weight:normal;letter-spacing:0}
-.spark{width:42%;position:absolute;bottom:12px;inset-inline-end:10px}
-.change{color:#23734b;font-weight:bold}
-.chart .row{gap:8px;flex-wrap:wrap}
-.chart button{font-size:12px;padding:6px 10px;border-radius:7px}
-.chart button[aria-pressed=true]{background:#e9f2e6;font-weight:bold}
-#plot{display:block;width:100%;margin-top:14px}
-.months{display:flex;justify-content:space-between;font-size:12px;color:#69786f}
-section.wrap{padding:110px 0}
-h2{font-size:clamp(40px,4.8vw,72px);max-width:850px;text-wrap:balance}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:42px;margin-top:55px}
-.features a{border-top:1px solid #bdcbbd;padding-top:26px}
-.features svg{width:28px;height:28px;color:#387155}
-.features h3,.more h3{font-size:25px;letter-spacing:-.04em;margin:20px 0 9px}
-.features p,.more p{color:#56655b}
-.more{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.more article{padding:clamp(25px,4vw,58px);border-radius:24px;background:#e8efdd}
-.more article+article{background:#f4ebdc}
-.more a{display:inline-flex;gap:10px;align-items:center;margin-top:26px;font-weight:bold}
-.symbols{display:flex;gap:7px}
-.symbols b{display:grid;place-items:center;background:#fff9;width:48px;height:48px;border-radius:50%;font-size:21px}
-footer{margin-top:80px!important;border-top:1px solid #ccd5ca;padding:32px 0;font-size:14px}
-[lang=ar] body{font-family:"Geeza Pro",Tahoma,Arial,sans-serif}
-[lang=ar] :is(h1,h2,h3,em,.tag,.logo){letter-spacing:0;line-height:1.35}
-[lang=ar] em{font-family:inherit;font-style:normal}
-@media(max-width:900px){
-nav{display:none}.preview{width:94%;display:block}aside{display:none}.scene{height:570px}.features{gap:22px}.hero{padding-top:60px}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body,h1,h2,h3,p{margin:0}
+body{font:500 16px/1.6 Manrope,Arial,sans-serif;color:#10111a;background:#fafafd}
+a,button{cursor:pointer;color:inherit;text-decoration:none}
+button{border:0;background:none;padding:0;font:inherit}
+:focus-visible{outline:3px solid #7388ff;outline-offset:4px}
+svg{display:block}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(88%,1240px);margin:auto}
+.dark{color:white;background:#090a10;position:relative;isolation:isolate;overflow:hidden}
+header,nav,.group,.logo,.cta,.row,.chip,.alert,.brands,.key,.tools,footer,.metric,.item{display:flex;align-items:center}
+header,.row,.brands,footer{justify-content:space-between}
+header{height:94px;border-bottom:1px solid #ffffff1a;font-size:14px;position:relative;z-index:3}
+.logo{font-size:30px;letter-spacing:-1.7px;gap:9px;font-weight:800}
+.logo svg{width:35px;height:35px}
+nav{gap:34px;color:#cdced9}
+.group{gap:24px}
+.tools{gap:8px}
+nav a:hover,.tools:hover,footer a:hover{color:#b3a6ff}
+.cta{gap:14px;justify-content:center;padding:16px 23px;border-radius:13px;font-weight:700;font-size:15px;transition:transform .25s,background .25s}
+.cta:hover{transform:translateY(-3px)}
+.primary{background:#c0b6ff;color:#100e20}
+.primary:hover{background:#d1caff}
+.secondary{border:1px solid #ffffff38;background:#ffffff07}
+.secondary:hover{background:#ffffff16}
+header .cta{background:#fff;color:#11111b;padding:11px 18px;font-size:14px;border-radius:11px}
+#menu{display:none}
+.hero{display:grid;grid-template-columns:49% 47%;justify-content:space-between;align-items:center;padding:clamp(84px,8vw,132px) 0 clamp(112px,10vw,170px)}
+.art{position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse 44% 65% at 80% 67%,#39318b 0%,#181746 49%,transparent 100%)}
+#silk{width:100%;height:100%;mask-image:linear-gradient(90deg,transparent 4%,black 65%)}
+.chip{gap:10px;font-size:13px;color:#d1cdfc;font-weight:600}
+.chip:before{content:"";width:7px;height:7px;border-radius:50%;background:#b3a1ff;box-shadow:0 0 0 5px #b3a1ff1a,0 0 17px #9b83ff}
+h1,h2,h3{font-weight:600;line-height:1.07;letter-spacing:-.061em}
+h1{font-size:clamp(58px,5.65vw,82px);margin:26px 0 24px}
+h1 span{display:block}
+h1 span:last-child{color:#b6abff}
+.intro p{font-size:clamp(17px,1.28vw,20px);max-width:470px;color:#b8bac9;line-height:1.65}
+.intro .group{gap:12px;margin-top:36px;flex-wrap:wrap}
+.stage{position:relative;width:100%;max-width:570px;justify-self:center;padding:0 5% 0 0}
+.panel,.alert{background:linear-gradient(116deg,#28283ff5,#141426f2 75%);border-radius:24px;border:1px solid #ffffff30;box-shadow:0 28px 85px #03031070,inset 0 1px #ffffff12;backdrop-filter:blur(22px)}
+.panel{padding:6%;position:relative}
+.panel .row{font-size:14px;color:#c4c5d6;gap:6px}
+.period{display:flex;gap:2px;background:#090a176e;border:1px solid #ffffff0f;border-radius:9px;padding:3px;font-size:12px}
+.period button{border-radius:6px;padding:5px 11px}
+.period button[aria-pressed=true]{color:#fff;background:#41415e}
+.metric{gap:12px;margin:9px 0 20px;flex-wrap:wrap}
+.metric b{font-size:clamp(30px,3vw,46px);line-height:1.35;letter-spacing:-.045em;font-weight:600}
+.metric small{font-size:.5em;letter-spacing:0;color:#aaaac3}
+#delta{color:#85ecc0;background:#10594c77;padding:4px 8px;border-radius:7px;font-size:13px}
+#graph{display:block;width:100%;overflow:visible}
+#months{font-size:11px;color:#c2c2d7;display:flex;justify-content:space-between;margin-top:10px}
+.summary{border-top:1px solid #ffffff1c;margin-top:22px;padding-top:19px;display:grid;grid-template-columns:1fr 1fr;font-size:13px;color:#bbbed0}
+.summary>div+div{border-inline-start:1px solid #ffffff1c;padding-inline-start:16%}
+.key{gap:8px}
+.key:before{content:"";width:8px;height:8px;border-radius:50%;background:#b5a1ff}
+.summary>div+div .key:before{background:#71d4f6}
+.summary b{font-size:clamp(16px,1.35vw,20px);color:white;font-weight:600;display:inline-block;margin-top:4px}
+.alert{position:absolute;bottom:-66px;inset-inline-end:0;padding:13px 18px;gap:13px;border-radius:17px;box-shadow:0 12px 42px #0005;background:#292940fa;font-size:14px;animation:rise .65s .25s both}
+.alert small,.item small{display:block;font-size:12px;color:#bab9d1}
+.badge{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#c6b5ff;color:#1c1735}
+.alert>b{margin-inline-start:18px;color:#98f4cb;font-size:13px}
+@keyframes rise{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+.brands{gap:24px;padding:38px 0;border-bottom:1px solid #dedee9;flex-wrap:wrap}
+.brands p{color:#64657a;font-size:14px;max-width:200px}
+.brands a{font-size:clamp(24px,2.25vw,36px);font-weight:800;letter-spacing:-.055em;color:#414353}
+.brands a:hover{color:#6552d9}
+.brands a:nth-child(4){font-size:clamp(32px,3vw,44px);font-weight:600}
+.brands a:last-child{letter-spacing:-.035em;font-size:clamp(18px,1.75vw,27px)}
+.zone{padding:clamp(80px,9vw,145px) 0}
+.label{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#6551d4;font-weight:800;margin-bottom:17px}
+h2{font-size:clamp(40px,4.25vw,64px)}
+.tour,.faq{display:grid;grid-template-columns:41% 51%;align-items:center;justify-content:space-between}
+.steps{margin-top:38px}
+.step{width:100%;text-align:start;display:flex;align-items:center;gap:15px;padding:20px 0;font-size:20px;font-weight:700;border-top:1px solid #ddddea;color:#68697d}
+.step:after{content:"+";margin-inline-start:auto}
+.step[aria-expanded=true]{color:#5541c4}
+.step[aria-expanded=true]:after{content:"−"}
+.step span:first-child{font-size:12px;font-weight:600;letter-spacing:.04em}
+.steps p{color:#616375;margin:0 0 24px;padding-inline-start:32px;max-width:435px}
+.example{background:radial-gradient(ellipse at 95% 0,#d5ceff,transparent 60%),linear-gradient(140deg,#efedff,#dfe8ff);border-radius:30px;padding:12% 9%;display:grid;align-items:center;min-height:460px}
+.sheet{padding:8%;border-radius:20px;background:white;box-shadow:0 16px 42px #31296019;animation:rise .35s both}
+.sheet h3{font-size:24px;letter-spacing:-.04em}
+.note{margin:22px 0;padding:15px 18px;border-radius:12px;background:#f4f4fa;font-size:15px}
+.item{gap:12px;margin:17px 0;font-size:14px}
+.item small{color:#656679}
+.item>b{margin-inline-start:auto;text-align:end}
+.item .badge{background:#ebe8ff;color:#6551d4}
+.sheet a{display:inline-flex;gap:8px;color:#5541c4;align-items:center;margin-top:13px;font-weight:700;font-size:14px}
+.sheet a:hover{text-decoration:underline}
+.faq{align-items:start;padding-bottom:100px}
+details{border-top:1px solid #dedee9;padding:22px 0}
+summary{cursor:pointer;font-size:18px;font-weight:700;display:flex;gap:14px;justify-content:space-between;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+"}
+details[open] summary:after{content:"−"}
+details p{color:#60627a;padding-top:14px}
+details a{color:#5541c4;text-decoration:underline}
+.close{text-align:center;padding:84px 0;background:radial-gradient(ellipse at 50% 150%,#4e3c9e,transparent 70%)}
+.close a{width:fit-content;margin:30px auto 0}
+footer{border-top:1px solid #ffffff24;padding:30px 0;color:#c7c7da;font-size:14px}
+[dir=rtl] body{font-family:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif}
+[dir=rtl] :is(h1,h2,h3,.logo,.label){letter-spacing:0;line-height:1.3}
+[dir=rtl] .stage{padding:0 0 0 5%}
+[dir=rtl] :is(.art,.arrow){transform:scaleX(-1)}
+@media(max-width:1020px){
+.wrap{width:91%}nav{gap:18px}header .group{gap:15px}
+.hero{grid-template-columns:48% 49%}h1{font-size:5.65vw}.intro .cta{font-size:14px;padding:14px;gap:8px}
+.stage{padding:0!important}.alert{bottom:-74px}.brands{gap:18px}.example{padding:7% 5%}
 }
-@media(max-width:650px){
-header{height:72px}.logo{font-size:23px;gap:5px}.logo svg{width:26px}header .actions{gap:14px}header .btn{font-size:12px;padding:10px 13px}header .arrow,.lang svg{display:none}
-.hero{padding-top:48px} .hero>p{width:90%;font-size:16px}.tag{font-size:10px}
-h1{font-size:clamp(40px,12.5vw,66px);width:97%}h1 em{display:block}
-.hero .actions{margin:26px auto 100px;gap:8px}.btn{padding:13px 16px;font-size:13px;gap:6px}
-.scene{height:320px;top:auto;bottom:145px}
-.preview{border-width:4px;border-radius:17px}.board{padding:17px 12px}.board h3{font-size:18px}.sample{font-size:10px}
-.stats{gap:5px;margin:14px 0}.stat{padding:9px 5px;font-size:10px;border-radius:9px}.stat b{font-size:clamp(13px,4vw,20px)}small{font-size:9px}.spark{display:none}
-.chart{padding:12px}.chart button{padding:5px;font-size:10px}.months{font-size:10px}
-section.wrap{padding:75px 0}.features,.more{grid-template-columns:1fr}.features{margin-top:32px;gap:32px}.features h3{margin-top:10px}footer{margin-top:50px!important}
+@media(max-width:820px){
+header{height:76px}#menu{display:block}nav{display:none;position:absolute;top:100%;width:100%;background:#191928;padding:24px;border-radius:16px;box-shadow:0 16px 30px #0003}nav.open{display:grid}
+.hero,.tour,.faq{grid-template-columns:100%;gap:46px}.hero{padding:62px 0 136px;gap:58px}
+.intro{text-align:center}.intro p{margin:auto}.intro .group,.chip{justify-content:center}
+h1{font-size:clamp(44px,9vw,70px)}.art{top:36%}#silk{mask-image:linear-gradient(transparent,black 40%)}
+.metric b{font-size:36px}.alert{bottom:-58px;inset-inline-end:-6px}
+.brands{justify-content:space-around;gap:14px;padding:30px 0}.brands p{width:100%;max-width:none;text-align:center}
+.faq{gap:32px;padding-bottom:68px}.example{min-height:380px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:560px){
+.logo{font-size:23px;gap:6px}.logo svg{width:27px}header .cta{padding:9px 11px;font-size:12px}header .cta svg,.tools svg{display:none}
+header .group{gap:13px}.intro p{font-size:16px}h1{font-size:clamp(37px,10.5vw,56px);margin:19px 0}.hero{padding:49px 0 110px;gap:40px}
+.intro .group{margin-top:26px;gap:9px}.intro .cta{font-size:13px;padding:13px}
+.panel{padding:18px;border-radius:19px}.panel .row{font-size:12px}.period button{padding:4px 8px}
+.metric b{font-size:27px}.metric{gap:8px}.summary{font-size:12px;margin-top:14px;padding-top:12px}.summary b{font-size:14px}
+.alert{padding:10px 13px;gap:9px;font-size:12px;bottom:-52px}.alert>b{margin-inline-start:5px;font-size:12px}
+.brands{display:grid;grid-template-columns:1fr 1fr;text-align:center}.brands p{grid-column:1/-1}
+.example{min-height:0;padding:28px 12px;border-radius:22px}.sheet{padding:20px 16px}.item{font-size:12px;gap:7px}.item .badge{width:32px;height:32px}.sheet h3{font-size:21px}
+h2{font-size:37px}.step{font-size:17px}footer .group{gap:12px;flex-wrap:wrap;justify-content:end}footer{gap:20px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<defs>
-<symbol id="mark" viewBox="0 0 36 36">
-<path fill="currentColor" d="M2 4h10v28H2zm13 0h4a14 14 0 0 1 0 28h-4V22h4a4 4 0 0 0 0-8h-4z"/>
-<path fill="#a3d953" d="M2 4h10v10L2 19z"/>
-</symbol>
-<symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
-<symbol id="book" viewBox="0 0 24 24"><path d="M5 20V5q0-2 2-2h12v18H7a2 2 0 0 1 0-4h12M9 8h6"/></symbol>
-<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18m-13 5 3 2 5-5"/></symbol>
-<symbol id="report" viewBox="0 0 24 24"><path d="M4 3v18h18M9 16v-5m5 5V7m5 9V3"/></symbol>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+<symbol id="lines" viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+<symbol id="receipt" viewBox="0 0 24 24"><path d="M5 3h14v18l-3-2-4 2-4-2-3 2zM9 8h6m-6 4h4"/></symbol>
+<symbol id="credit" viewBox="0 0 24 24"><path d="M18 6 6 18m0-10v10h10"/></symbol>
+<symbol id="debit" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
 </defs></svg>
+<div class="dark">
+<div class="art" aria-hidden="true">
+<svg id="silk" viewBox="0 0 1440 800" preserveAspectRatio="none">
+<defs>
+<linearGradient id="thread" x1="0" y1="1" x2="1" y2="0">
+<stop stop-color="#2a24a0"/><stop offset=".28" stop-color="#7973fa"/><stop offset=".42" stop-color="#e6dbff"/><stop offset=".55" stop-color="#6342ec"/><stop offset=".78" stop-color="#8d79ff"/><stop offset=".91" stop-color="#decfff"/><stop offset="1" stop-color="#6553ff"/>
+</linearGradient>
+<filter id="glow" x="-25%" y="-40%" width="150%" height="180%"><feGaussianBlur stdDeviation="17"/></filter>
+<g id="ribbon" stroke="url(#thread)" fill="none"></g>
+</defs>
+<use href="#ribbon" filter="url(#glow)" opacity=".75"/>
+<use href="#ribbon"/>
+</svg>
+</div>
 <header class="wrap">
-<a class="logo" href="./"><svg><use href="#mark"/></svg><span data-ar="دفتر">Daftar</span></a>
-<nav>
-<a href="#features" data-ar="المزايا">Features</a>
-<a href="#accountants" data-ar="المحاسبون">Accountants</a>
-<a href="#integrations" data-ar="التكاملات">Integrations</a>
+<a class="logo" href="./"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#b7aaff" d="M3 4h12a14 14 0 0 1 0 28H3l7-8h5a6 6 0 0 0 0-12H3z"/><path fill="#fff" d="M3 15h14L3 30z"/></svg><span data-ar="دفتر">Daftar</span></a>
+<nav id="nav">
+<a href="#product"><span data-ar="المنتج">Product</span></a>
+<a href="accountants/"><span data-ar="المحاسبون">Accountants</span></a>
+<a href="#integrations"><span data-ar="التكاملات">Integrations</span></a>
+<a href="#faq"><span data-ar="الأسئلة الشائعة">FAQ</span></a>
 </nav>
-<div class="actions">
-<button id="language" class="lang"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg><span data-ar="English">العربية</span></button>
-<a class="btn" href="dashboard/"><span data-ar="افتح التجربة">Open demo</span><span class="arrow">↗</span></a>
+<div class="group">
+<button class="tools" id="language"><svg aria-hidden="true" class="ico globe"><use href="#globe"/></svg><span data-ar="English">العربية</span></button>
+<a class="cta" href="dashboard/"><span data-ar="افتح التطبيق">Open app</span><svg aria-hidden="true" class="ico arrow"><use href="#arrow"/></svg></a>
+<button id="menu" aria-label="Menu / القائمة" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" class="ico lines"><use href="#lines"/></svg></button>
 </div>
 </header>
-<main>
-<section class="hero">
-<div class="scene" aria-hidden="true">
-<svg viewBox="0 0 1440 610" preserveAspectRatio="none">
-<defs>
-<linearGradient id="sky" x2="0" y2="1"><stop offset=".26" stop-color="#fbfaf4"/><stop offset=".77" stop-color="#f9e8c7"/></linearGradient>
-<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#fbfaf4" stop-opacity="0"/><stop offset="1" stop-color="#fbfaf4"/></linearGradient>
-<pattern id="windows" width="6" height="7" patternUnits="userSpaceOnUse"><path stroke="#fff7d9" stroke-opacity=".55" d="M0 1h4"/></pattern>
-<g id="town" fill="#aec0a7">
-<path d="M0 405V313h22v-24h18v47h12v-16h15v20h16v-42h24v28h19v-16h8v-36h21v41h13v27h18v-57h12v-13h9v13h6v51h21v-16h19v-19h28v43h11v-19h32v80z"/>
-<path fill="url(#windows)" d="M0 405v-90h20v90zm84 0V300h19v105zm104 0V290h24v115zm65 0V303h26v102z"/>
-</g>
-</defs>
-<path fill="url(#sky)" d="M0 0h1440v500H0z"/>
-<circle cx="1274" cy="270" r="59" fill="#f6cb84"/>
-<path fill="#e8dfc3" d="M0 278Q92 310 160 301T420 362L960 370Q1110 325 1190 334T1440 268V460H0Z"/>
-<use href="#town"/><use href="#town" transform="translate(1440 0) scale(-1 1)"/>
-<g fill="#739785">
-<path fill-rule="evenodd" d="M85 390l4-204q23-9 46 0l5 204zM96 192q14 87 32 0Z"/>
-<path fill="#4f786b" d="M85 390l4-204 7 6 4 198zM0 370V247l35 34v96zm157 13V270l20-24v137z"/>
-<path fill="url(#windows)" d="M102 386V241h29v145zM4 364v-99l25 21v78z"/>
-<path d="M1304 380l-28-196-29 196h10l19-135 18 135zM1340 380V239l33-20v161zM1390 381v-83l23-43v126z"/>
-<path fill="#436e5f" d="M1276 157l-2 52h4zM1340 239l12 11v128h-12zM1409 261l19 23v94h-19z"/>
-<circle cx="1276" cy="261" r="11" fill="#917c58"/>
-<path stroke="#729180" stroke-width="4" d="M1258 305h36m-43 31h50"/>
-<path fill="url(#windows)" d="M1355 379V241l15-12v150z"/>
-</g>
-<path fill="#91aa8d" d="M0 335Q150 374 332 350T690 412Q881 358 1093 366T1440 327V490H0Z"/>
-<path fill="#527f69" d="M0 355Q129 365 301 432L1122 423Q1358 373 1440 340V486H0Z"/>
-<path fill="#2e5949" d="M0 397Q165 401 340 482H1050Q1200 423 1440 379V520H0Z"/>
-<path fill="none" stroke="#63806c" stroke-width="2" d="M179 200q10-1 14 6 3-8 12-10m8 26q7-2 11 4 4-7 10-7m946 30q10-3 15 5 3-9 12-10"/>
-<path fill="url(#fade)" d="M0 365h1440v155H0z"/>
-</svg></div>
-<div class="tag"><svg width="21" height="23" viewBox="0 0 24 26" fill="currentColor"><path d="M11 23l1-16 2 16zM12 9Q4 5 1 13 2 4 10 6 6 1 2 4 8-2 12 5 16-2 22 4 16 1 14 6 23 4 23 13 20 5 12 9M11 8Q4 8 5 17L12 9l7 8q1-9-8-9"/></svg><span data-ar="للشركات الناشئة في السعودية">Built for Saudi startups</span></div>
-<h1><span data-ar="ماليّاتك،">Your finances,</span> <em data-ar="بكل وضوح.">in focus.</em></h1>
-<p data-ar="سجّل معاملاتك، وتابع سيولتك ومواعيد التزاماتك في مكان واحد، بالعربية والإنجليزية.">Keep your books, track cash flow, and stay ahead of Saudi filing deadlines in English and Arabic.</p>
-<div class="actions">
-<a class="btn" href="dashboard/"><span data-ar="جرّب دفتر">Try the demo</span><span class="arrow">→</span></a>
-<a class="btn light" href="#features"><span data-ar="استكشف المزايا">Explore features</span> ↓</a>
+<main class="wrap hero">
+<div class="intro">
+<div class="chip"><span data-ar="مصمّم للشركات الناشئة في السعودية">Built for Saudi startups</span></div>
+<h1><span data-ar="دفاترك.">Your books.</span><span data-ar="سيولتك.">Your cash flow.</span><span data-ar="في مكان واحد.">One place.</span></h1>
+<p><span data-ar="سجّل مصروفاتك، وتابع حركة أموالك، وراجع مواعيد الإقرارات في السعودية بالعربية والإنجليزية.">Log expenses, see where your money goes, and keep track of Saudi filing deadlines. All in English and Arabic.</span></p>
+<div class="group"><a class="cta primary" href="dashboard/"><span data-ar="جرّب دفتر">Try the demo</span><svg aria-hidden="true" class="ico arrow"><use href="#arrow"/></svg></a><a class="cta secondary" href="#product"><span data-ar="كيف يعمل؟">How it works</span><svg aria-hidden="true" class="ico down"><use href="#down"/></svg></a></div>
 </div>
-<div class="preview">
-<aside>
-<div class="logo"><svg><use href="#mark"/></svg><span data-ar="دفتر">Daftar</span></div>
-<div class="current"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><use href="#grid"/></svg><span data-ar="نظرة عامة">Overview</span></div>
-<div id="links"></div>
-</aside>
-<div class="board">
-<div class="row"><h3 data-ar="نظرة مالية عامة">Financial overview</h3><span class="sample" data-ar="بيانات تجريبية">Sample data</span></div>
-<div class="stats">
-<div class="stat"><span data-ar="الرصيد النقدي">Cash balance</span><b dir="ltr">284,500 <small>SAR</small></b><span class="change" dir="ltr">↗ 12.4%</span></div>
-<div class="stat"><span data-ar="الإيرادات">Revenue</span><b dir="ltr">86,200 <small>SAR</small></b><span class="change" dir="ltr">↗ 18.2%</span></div>
-<div class="stat"><span data-ar="المصروفات">Expenses</span><b dir="ltr">54,800 <small>SAR</small></b><span dir="ltr">↘ 4.6%</span></div>
-</div>
-<div class="chart">
-<div class="row"><strong data-ar="التدفق النقدي">Cash flow</strong><div>
-<button data-range="6" aria-pressed="true" data-ar="٦ أشهر">6 months</button>
-<button data-range="12" aria-pressed="false" data-ar="سنة">1 year</button>
-</div></div>
-<svg id="plot" viewBox="0 0 660 130" aria-hidden="true">
-<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#9dde80" stop-opacity=".62"/><stop offset="1" stop-color="#9dde80" stop-opacity=".02"/></linearGradient></defs>
-<path stroke="#dae4dc" stroke-dasharray="4 4" d="M0 20h660M0 65h660M0 110h660"/>
-<path id="fill" fill="url(#area)"/><path id="line" fill="none" stroke="#287452" stroke-width="3" stroke-linejoin="round"/>
+<div class="stage">
+<div class="panel">
+<div class="row"><span><span data-ar="رصيد تجريبي">Cash balance · Demo</span></span>
+<div class="period" dir="ltr"><button data-period="3" aria-pressed="false"><span data-ar="3 أشهر">3M</span></button><button data-period="6" aria-pressed="true"><span data-ar="6 أشهر">6M</span></button><button data-period="12" aria-pressed="false"><span data-ar="سنة">12M</span></button></div></div>
+<div class="metric" aria-live="polite"><b dir="ltr">284,500 <small>SAR</small></b><span id="delta" dir="ltr"></span></div>
+<svg id="graph" viewBox="0 0 440 152" aria-hidden="true">
+<defs><linearGradient id="wash" x2="0" y2="1"><stop stop-color="#a991ff" stop-opacity=".48"/><stop offset="1" stop-color="#9e85ff" stop-opacity="0"/></linearGradient></defs>
+<path stroke="#ffffff20" stroke-dasharray="3 5" d="M0 15H440M0 55H440M0 95H440M0 135H440"/>
+<path id="area" fill="url(#wash)"/><path id="curve" fill="none" stroke="#c0aeff" stroke-width="3.4" stroke-linejoin="round"/>
+<circle cx="438" cy="10" r="11" fill="#beabff42"/><circle cx="438" cy="10" r="5" fill="#c5b5ff" stroke="#fff" stroke-width="2"/>
 </svg>
-<div class="months" dir="ltr"></div>
-</div></div></div>
-</section>
-<section class="wrap" id="features">
-<h2><span data-ar="من أول قيد">From your first entry</span> <em data-ar="إلى إقفال الشهر.">to month-end.</em></h2>
-<div class="features">
-<a href="log/"><svg fill="none" stroke="currentColor" stroke-width="1.6"><use href="#book"/></svg><h3 data-ar="سجّل معاملة ↖">Log a transaction ↗</h3><p data-ar="صف المصروف بكلماتك، ثم راجع الحساب المقترح وطرفي القيد.">Describe an expense in your own words. Review the suggested account, debit, and credit.</p></a>
-<a href="compliance/"><svg fill="none" stroke="currentColor" stroke-width="1.6"><use href="#calendar"/></svg><h3 data-ar="تابع التزاماتك ↖">Track deadlines ↗</h3><p data-ar="تابع حد التسجيل في ضريبة القيمة المضافة وراجع مواعيد الإقرارات والتجديدات القادمة.">Monitor your VAT registration threshold and see upcoming filings and renewals on one calendar.</p></a>
-<a href="reports/"><svg fill="none" stroke="currentColor" stroke-width="1.6"><use href="#report"/></svg><h3 data-ar="راجع نتائج الشهر ↖">Review the month ↗</h3><p data-ar="اطّلع على ملخص مبسّط لنتائج الشهر بجانب قائمة الدخل والميزانية العمومية.">Read a plain-language summary alongside your income statement and balance sheet.</p></a>
+<div id="months" dir="ltr"></div>
+<div class="summary">
+<div><span class="key"><span data-ar="المقبوضات">Money in</span></span><b dir="ltr" id="income"></b></div>
+<div><span class="key"><span data-ar="المدفوعات">Money out</span></span><b dir="ltr" id="spent"></b></div>
+</div></div>
+<div class="alert"><div class="badge"><svg aria-hidden="true" class="ico receipt"><use href="#receipt"/></svg></div><div><strong><span data-ar="فاتورة مدفوعة">Invoice paid</span></strong><small><span data-ar="معاملة تجريبية">Sample transaction</span></small></div><b dir="ltr">+ 12,500 SAR</b></div>
 </div>
-</section>
-<div class="wrap more">
-<article id="accountants"><div class="symbols" aria-hidden="true"><b>س</b><b>ع</b><b>ن</b></div>
-<h3 data-ar="تحتاج رأي محاسب؟">Need a second opinion?</h3><p data-ar="قارن بين تخصصات المحاسبين وأسعارهم في الدليل التجريبي.">Compare specialties and rates in the demo accountant directory.</p>
-<a href="accountants/"><span data-ar="تصفّح المحاسبين">Browse accountants</span><span class="arrow">→</span></a></article>
-<article id="integrations"><div class="symbols" aria-hidden="true"><b>W</b><b>Q</b><b>O</b><b>Z</b></div>
-<h3 data-ar="تستخدم برنامج محاسبة؟">Already keeping books?</h3><p data-ar="استكشف تجربة الربط مع وافق وقيود وأودو وزوهو بوكس باستخدام بيانات تجريبية.">Preview connections to Wafeq, Qoyod, Odoo, and Zoho Books using sample data.</p>
-<a href="integrations/"><span data-ar="استكشف التكاملات">Explore integrations</span><span class="arrow">→</span></a></article>
+</main></div>
+<div class="wrap brands" id="integrations">
+<p><span data-ar="استكشف خيارات الربط مع برنامجك المحاسبي">Explore demo integrations with your accounting tools</span></p>
+<a href="integrations/" dir="ltr">Wafeq</a>
+<a href="integrations/" dir="ltr">Qoyod</a>
+<a href="integrations/" dir="ltr">odoo</a>
+<a href="integrations/" dir="ltr">Zoho Books</a>
 </div>
-</main>
-<footer class="wrap"><a class="logo" href="./"><svg><use href="#mark"/></svg><span data-ar="دفتر">Daftar</span></a><a href="dashboard/" data-ar="افتح التجربة ↖">Open demo ↗</a></footer>
+<section class="wrap zone tour" id="product">
+<div><div class="label"><span data-ar="كيف يعمل دفتر؟">How Daftar works</span></div>
+<h2><span data-ar="تتبّع حركة أموالك.">Follow the money.</span></h2>
+<div class="steps">
+<button class="step" aria-expanded="true" aria-controls="desc0 sheet0"><span>01</span><span data-ar="سجّل مصروفًا">Log an expense</span></button>
+<p id="desc0" ><span data-ar="اكتب تفاصيل الشراء بأسلوبك، ثم راجع طرفي القيد المقترح قبل تسجيله.">Describe a purchase in everyday language. Review both sides of the suggested entry before you record it.</span></p>
+<button class="step" aria-expanded="false" aria-controls="desc1 sheet1"><span>02</span><span data-ar="راجع نتائج الشهر">Review the month</span></button>
+<p id="desc1" hidden><span data-ar="قارن الإيرادات بالمصروفات لمعرفة صافي الربح. افتح التقارير للاطّلاع على التفاصيل.">Compare revenue with expenses and see how much profit remains. Open the reports to see the full breakdown.</span></p>
+<button class="step" aria-expanded="false" aria-controls="desc2 sheet2"><span>03</span><span data-ar="تابع المواعيد">Track deadlines</span></button>
+<p id="desc2" hidden><span data-ar="راجع تقويم التجديدات والإقرارات لمعرفة المواعيد الأقرب وما يحتاج إلى متابعتك.">Check the calendar for upcoming renewals and filing dates. See which items need attention first.</span></p>
+</div></div>
+<div class="example">
+<article class="sheet" id="sheet0" >
+<h3><span data-ar="القيد المقترح">Suggested entry</span></h3>
+<p class="note"><span data-ar="«دفعنا ٢٬٤٠٠ ريال لإيجار المكتب.»">“We paid 2,400 SAR for office rent.”</span></p>
+<div class="item"><div class="badge"><svg aria-hidden="true" class="ico debit"><use href="#debit"/></svg></div><div><span data-ar="إيجار المكتب">Office rent</span><small><span data-ar="مدين">Debit</span></small></div><b dir="ltr">2,400 SAR</b></div>
+<div class="item"><div class="badge"><svg aria-hidden="true" class="ico credit"><use href="#credit"/></svg></div><div><span data-ar="الحساب البنكي">Bank account</span><small><span data-ar="دائن">Credit</span></small></div><b dir="ltr">2,400 SAR</b></div>
+<a href="log/"><span data-ar="جرّب تسجيل مصروف">Try expense logging</span><svg aria-hidden="true" class="ico arrow"><use href="#arrow"/></svg></a>
+</article>
+<article class="sheet" id="sheet1" hidden>
+<h3><span data-ar="ملخص الشهر">Monthly summary</span></h3>
+<p class="note"><span data-ar="صافي الربح التجريبي • ٣١٬٤٠٠ ريال">Sample net profit • 31,400 SAR</span></p>
+<div class="item"><div class="badge"><svg aria-hidden="true" class="ico debit"><use href="#debit"/></svg></div><div><span data-ar="الإيرادات">Revenue</span><small><span data-ar="هذا الشهر">This month</span></small></div><b dir="ltr">86,200 SAR</b></div>
+<div class="item"><div class="badge"><svg aria-hidden="true" class="ico credit"><use href="#credit"/></svg></div><div><span data-ar="المصروفات">Expenses</span><small><span data-ar="هذا الشهر">This month</span></small></div><b dir="ltr">54,800 SAR</b></div>
+<a href="reports/"><span data-ar="استكشف التقارير">Explore reports</span><svg aria-hidden="true" class="ico arrow"><use href="#arrow"/></svg></a>
+</article>
+<article class="sheet" id="sheet2" hidden>
+<h3><span data-ar="التذكيرات القادمة">Upcoming reminders</span></h3>
+<p class="note"><span data-ar="تقويم تجريبي لشركة سعودية">Example calendar for a Saudi company</span></p>
+<div class="item"><div class="badge"><svg aria-hidden="true" class="ico receipt"><use href="#receipt"/></svg></div><div><span data-ar="إقرار الضريبة">VAT return</span><small><span data-ar="تقديم إقرار">Filing</span></small></div><b dir="auto"><span data-ar="٣ أيام">3 days</span></b></div>
+<div class="item"><div class="badge"><svg aria-hidden="true" class="ico receipt"><use href="#receipt"/></svg></div><div><span data-ar="السجل التجاري">Business registration</span><small><span data-ar="مراجعة سنوية">Annual review</span></small></div><b dir="auto"><span data-ar="١٨ يومًا">18 days</span></b></div>
+<a href="compliance/"><span data-ar="افتح التقويم">View calendar</span><svg aria-hidden="true" class="ico arrow"><use href="#arrow"/></svg></a>
+</article>
+</div></section>
+<section class="wrap faq" id="faq">
+<div><div class="label"><span data-ar="الأسئلة الشائعة">FAQ</span></div><h2><span data-ar="قبل أن تبدأ">Before you start</span></h2></div>
+<div><details><summary><span data-ar="هل أحتاج إلى حساب لتجربة دفتر؟">Can I try Daftar without signing up?</span></summary><p><span data-ar="لا، تفتح النسخة التجريبية على شركة افتراضية بمعاملات جاهزة، ويمكنك تصفحها دون إدخال بياناتك المالية.">Yes. The demo opens a sample company with example transactions. You can explore the books without entering your own financial details.</span> </p></details>
+<details><summary><span data-ar="هل يدعم دفتر العربية؟">Can I use Daftar in Arabic?</span></summary><p><span data-ar="نعم. غيّر اللغة من أعلى الصفحة، وسيحفظ دفتر اختيارك في المتصفح ويضبط اتجاه القراءة.">Yes. Switch languages at the top of the page. Daftar remembers your choice in this browser and adjusts the reading direction.</span> </p></details>
+<details><summary><span data-ar="هل يمكنني ربط برنامجي المحاسبي؟">Can I connect my accounting software?</span></summary><p><span data-ar="يمكنك تجربة خطوات الربط باستخدام بيانات افتراضية. لا تصل النسخة التجريبية إلى حساباتك ولا تزامن معاملات فعلية.">You can try the connection flow using sample data. This demo does not access your accounts or sync live transactions.</span> </p></details>
+<details><summary><span data-ar="أين أجد محاسبًا؟">Where can I find an accountant?</span></summary><p><span data-ar="يمكنك مقارنة التخصصات والأسعار بالساعة في دليل المحاسبين. الملفات والحجوزات تجريبية.">The demo directory lets you compare specialties and hourly rates. The profiles and bookings are illustrative.</span> <a href="accountants/"><span data-ar="تصفّح المحاسبين">Browse accountants</span></a></p></details></div>
+</section>
+<div class="dark">
+<section class="close wrap"><h2><span data-ar="استكشف حسابات شركة تجريبية.">Explore a sample company.</span></h2><a class="cta primary" href="dashboard/"><span data-ar="جرّب دفتر">Explore demo</span><svg aria-hidden="true" class="ico arrow"><use href="#arrow"/></svg></a></section>
+<footer class="wrap"><a class="logo" href="./"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#b7aaff" d="M3 4h12a14 14 0 0 1 0 28H3l7-8h5a6 6 0 0 0 0-12H3z"/><path fill="#fff" d="M3 15h14L3 30z"/></svg><span data-ar="دفتر">Daftar</span></a><div class="group"><a href="ledger/"><span data-ar="دفتر الأستاذ">Ledger</span></a><a href="explain/"><span data-ar="المصطلحات">Glossary</span></a><a href="accountants/"><span data-ar="المحاسبون">Accountants</span></a></div></footer>
+</div>
 <script>
-const select = selector => document.querySelector(selector);
-const all = selector => document.querySelectorAll(selector);
-for (const [path, icon, en, ar] of [
-  ['ledger','book','Ledger','دفتر الأستاذ'],
-  ['compliance','calendar','Compliance','الالتزامات'],
-  ['reports','report','Reports','التقارير']
-]) {
-  select('#links').insertAdjacentHTML('beforeend',
-    `<a href="${path}/"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><use href="#${icon}"/></svg><span data-ar="${ar}">${en}</span></a>`);
-}
-const sparks = ['0,26 13,20 22,23 38,12 51,17 65,7 77,10 90,2','0,28 11,19 24,21 38,15 49,19 66,6 78,11 90,3','0,6 12,11 26,7 38,19 48,17 56,22 69,15 79,22 90,26'];
-all('.stat').forEach((stat,i) => stat.insertAdjacentHTML('beforeend',
-  `<svg class="spark" viewBox="0 0 90 32" aria-hidden="true"><polyline points="${sparks[i]}" fill="none" stroke="${i===2?'#d68d49':'#43956c'}" stroke-width="2" stroke-linejoin="round"/></svg>`));
+const $ = id => document.getElementById(id);
+const all = selector => Array.from(document.querySelectorAll(selector));
 
-let months = 6;
-function drawChart() {
-  const values = [109,94,102,80,89,76,91,70,78,54,65,72,89,76,83,55,64,46,53,29,42,38,15,24,9];
-  const series = values.slice(-2*months-1);
-  const line = series.map((y,i) => (i?'L':'M') + i*330/months + ' ' + y).join(' ');
-  select('#line').setAttribute('d',line);
-  select('#fill').setAttribute('d',line+' V130 H0 Z');
-  const format = new Intl.DateTimeFormat(document.documentElement.lang, {month:'short'});
-  select('.months').replaceChildren();
-  for(let i=12-months; i<12; i+=months/6) {
-    const label = document.createElement('span');
-    label.textContent = format.format(new Date(2026,i,1));
-    select('.months').append(label);
-  }
-  all('[data-range]').forEach(button => button.setAttribute('aria-pressed',Number(button.dataset.range)===months));
+// Two folds of fine threads behind the preview.
+for (let i = 0; i < 105; i++) {
+  const f = i / 104;
+  const strand = document.createElementNS('http://www.w3.org/2000/svg','path');
+  strand.setAttribute('d',`M-30 ${865-f*130} C430 ${880-f*280} 600 ${310+f*560} 950 ${550+f*190} S1320 ${20+f*510} 1510 ${210-f*160}
+    M350 900 C650 ${800-f*470} 1120 ${1150-f*690} 1530 ${330+f*390}`);
+  strand.setAttribute('stroke-width', (0.65 + f).toFixed(2));
+  strand.setAttribute('opacity', (.32 + .52*f).toFixed(2));
+  $('ribbon').append(strand);
 }
-all('[data-range]').forEach(button => button.onclick = () => {
-  months = Number(button.dataset.range);
-  drawChart();
+
+const periods = {
+  3:[86200,54800], 6:[162700,95200], 12:[318000,209000]
+};
+const balances = [175500,183100,168300,188000,192500,204800,199200,191300,198700,201600,219000,213700,217000,229500,226300,241900,237800,231300,253100,249000,262000,271100,265800,278000,284500];
+let period = 6;
+function chart() {
+  const [income, spent] = periods[period];
+  const format = number => number.toLocaleString('en-US') + ' SAR';
+  $('income').textContent = format(income);
+  $('spent').textContent = format(spent);
+  const data = balances.slice(-period*2-1);
+  const max = Math.max(...data), min = Math.min(...data);
+  $('delta').textContent = '↗ ' + ((data.at(-1)/data[0]-1)*100).toFixed(1) + '%';
+  const points = data.map((n,i) => [438*i/(data.length-1),10+122*(max-n)/(max-min)]);
+  let line = 'M' + points[0].join(' ');
+  for (let i = 1; i < points.length; i++) {
+    const [x,y] = points[i], [px,py] = points[i-1];
+    const mid = (px+x)/2;
+    line += ` C${mid} ${py} ${mid} ${y} ${x} ${y}`;
+  }
+  $('curve').setAttribute('d',line);
+  $('area').setAttribute('d',line+' V152 H0 Z');
+  const month = new Intl.DateTimeFormat(document.documentElement.lang,{month:'short'});
+  $('months').replaceChildren();
+  const count = Math.min(6,period);
+  for (let i=0; i<count; i++) {
+    const label = document.createElement('span');
+    label.textContent = month.format(new Date(2026,12-period+Math.round(i*(period-1)/(count-1)),1));
+    $('months').append(label);
+  }
+  all('[data-period]').forEach(b => b.setAttribute('aria-pressed',Number(b.dataset.period)===period));
+}
+all('[data-period]').forEach(b => b.onclick = () => {
+  period = Number(b.dataset.period);
+  chart();
+});
+const steps = all('.step');
+steps.forEach((button,index) => button.onclick = () => {
+  steps.forEach((other,i) => {
+    other.setAttribute('aria-expanded',i===index);
+    $('desc'+i).hidden = $('sheet'+i).hidden = i!==index;
+  });
+});
+function menu(open) {
+  $('nav').classList.toggle('open',open);
+  $('menu').setAttribute('aria-expanded',open);
+}
+$('menu').onclick = () => menu(!$('nav').classList.contains('open'));
+$('nav').onclick = () => menu(false);
+document.addEventListener('keydown',event => {
+  if (event.key==='Escape' && $('nav').classList.contains('open')) {
+    menu(false);
+    $('menu').focus();
+  }
 });
 const title = document.title;
 function setLanguage(arabic) {
   document.documentElement.lang = arabic?'ar':'en';
   document.documentElement.dir = arabic?'rtl':'ltr';
-  document.title = arabic?'دفتر | إدارة مالية للشركات الناشئة في السعودية':title;
+  document.title = arabic?'دفتر | محاسبة للشركات الناشئة في السعودية':title;
   all('[data-ar]').forEach(el => {
     el.dataset.en ??= el.textContent;
     el.textContent = arabic?el.dataset.ar:el.dataset.en;
   });
-  drawChart();
+  chart();
 }
-let saved = 'en';
+let saved;
 try { saved = localStorage.getItem('lang'); } catch {}
 setLanguage(saved==='ar');
-select('#language').onclick = () => {
+$('language').onclick = () => {
   setLanguage(document.documentElement.lang==='en');
   try { localStorage.setItem('lang',document.documentElement.lang); } catch {}
 };
